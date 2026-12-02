@@ -2,14 +2,14 @@
 
 **Stronghold**, the first map for **Dr K's SPZombies**. Where it all started: a strange rock landed in Customs, Reshala's boys got hold of it and ran, and everyone turned. Hold out in the old factory against the never-ending nightmare: barricaded windows, doors to buy, a basement to fight down into, and an exfil that opens if you last long enough.
 
-Version 0.2.0, for **SPT 4.1.6**. Made by **Kenner**.
+Version 0.2.1, for **SPT 4.1.6**. Made by **Kenner**.
 
 ## Requirements
 
 | Mod | Version | Why |
 |---|---|---|
 | SPT | 4.1.x (made on 4.1.6) | |
-| [Dr K's SPZombies](https://github.com/Kennerz77/KennerZombiesSPT) (and its requirements) | 0.2.0 or newer | The zombies mode this map is for |
+| [Dr K's SPZombies](https://github.com/Kennerz77/KennerZombiesSPT) (and its requirements) | 0.3.0 or newer | The zombies mode this map is for |
 
 ## Installing
 
@@ -37,5 +37,6 @@ Delete `BepInEx\plugins\Kennerz_ZM_Stronghold`.
 
 ## Changelog
 
+- **0.2.1:** fixed openings around the map, for SPZombies 0.3.0.
 - **0.2.0:** more barricaded windows and new openings in the factory, with more zombie spawns. Zombies now drop down from the upper walkways to follow you instead of getting stuck on the stairs. The stray blue cube is gone. Every wall piece you can see is now solid. No other mod needed any more: SPZombies 0.2.0 loads the map itself, and everything is in one folder.
 - **0.1.0:** first release.
